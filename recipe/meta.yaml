@@ -3,7 +3,7 @@
 
 package:
   name: r-etm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b2278c7eaa1f1813d4cbb02ba6e3bd112517428dcdea0f0938c436bc992a6d65
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
